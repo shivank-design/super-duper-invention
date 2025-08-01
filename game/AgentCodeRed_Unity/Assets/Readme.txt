@@ -1,0 +1,1 @@
+This is the Assets folder for Agent: Code Red. Add your scenes, scripts, and art here.
